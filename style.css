@@ -1,0 +1,35 @@
+@font-face{font-family:Creato;font-weight:400;src:url(assets/creato_regular.otf)}
+@font-face{font-family:Creato;font-weight:500;src:url(assets/creato_medium.otf)}
+@font-face{font-family:Creato;font-weight:700;src:url(assets/creato_bold.otf)}
+@font-face{font-family:Creato;font-weight:800;src:url(assets/creato_extrabold.otf)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#0B1A1D}
+body{min-height:100vh;display:flex;flex-direction:column;font:400 17px/1.6 Creato,system-ui,sans-serif;color:#F2FBFC;
+background:linear-gradient(160deg,#1F4D54 0%,#0E2327 62%,#0B1A1D 100%) fixed}
+a{color:#5CC2CC;text-decoration:none}
+a:hover{text-decoration:underline}
+main{flex:1;width:100%;max-width:960px;margin:0 auto;padding:0 24px}
+header{text-align:center;padding:96px 0 72px}
+header h1{font-weight:800;font-size:clamp(40px,7vw,68px);line-height:1.05;letter-spacing:-1px}
+header p{margin:20px auto 0;max-width:520px;font-weight:500;font-size:20px;color:#9BE7EE}
+h2.label{font-weight:700;font-size:15px;letter-spacing:3px;text-transform:uppercase;color:#7FA6AB;margin-bottom:18px}
+.app{display:grid;grid-template-columns:1fr 260px;gap:40px;align-items:end;background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.09);border-radius:28px;padding:40px 40px 0;overflow:hidden}
+.info{padding-bottom:40px;align-self:center}
+.info img{width:76px;height:76px;border-radius:18px;display:block}
+.info h3{margin-top:20px;font-weight:800;font-size:34px}
+.info p{margin-top:8px;color:#C5DADD;max-width:420px}
+.badge{display:inline-block;margin-top:20px;padding:6px 14px;border-radius:99px;background:#5CC2CC;color:#08282C;font-weight:700;font-size:14px}
+.links{margin-top:24px;display:flex;flex-wrap:wrap;gap:22px;font-weight:500}
+.phone{height:400px;overflow:hidden;border:8px solid #2A3A3F;border-bottom:0;border-radius:38px 38px 0 0;background:#191C20;padding:16px 6px 0;
+box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.phone img{display:block;width:100%}
+footer{text-align:center;padding:56px 24px 32px;font-size:15px;color:#7FA6AB}
+article{max-width:720px;margin:0 auto;padding:40px 0;color:#DCEBED;overflow-wrap:anywhere}
+article h1{font-weight:800;font-size:32px;line-height:1.2;color:#F2FBFC;margin-bottom:16px}
+article h2{font-weight:700;font-size:20px;color:#F2FBFC;margin:30px 0 8px}
+article p{margin-bottom:10px}
+article hr{border:0;border-top:1px solid rgba(255,255,255,.15);margin:48px 0}
+.back{display:inline-block;margin-top:40px;font-weight:700}
+@media(max-width:680px){header{padding:64px 0 48px}.app{grid-template-columns:1fr;padding:28px 24px 0}
+.info{padding-bottom:0}.phone{width:240px;height:320px;justify-self:center}}
