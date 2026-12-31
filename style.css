@@ -33,6 +33,8 @@ h2.label{font-family:Metropolitan,Creato,sans-serif;font-weight:400;font-size:34
 .phone{height:390px;overflow:hidden;border:2px solid #fff;border-bottom:0;border-radius:30px 30px 0 0;background:#191C20;padding:14px 6px 0;box-shadow:0 0 28px rgba(255,255,255,.28)}
 .phone img{display:block;width:100%}
 footer{text-align:center;padding:56px 24px 32px;font-size:15px;color:#9a9ab0}
+footer .brand{font-family:Metropolitan,Creato,sans-serif;font-size:24px;letter-spacing:1px}
+footer .sep{margin:0 14px}
 .bar{height:6px;background:linear-gradient(90deg,#fb3b10,#0505f5)}
 article{max-width:720px;margin:0 auto;padding:32px 0;color:#dcdce8;overflow-wrap:anywhere}
 article h1{font-weight:800;font-size:32px;line-height:1.2;color:#fff;margin-bottom:16px}
