@@ -1,3 +1,4 @@
+@font-face{font-family:Metropolitan;font-display:swap;src:url(assets/metropolitan.ttf)}
 @font-face{font-family:Creato;font-weight:400;font-display:swap;src:url(assets/creato_regular.otf)}
 @font-face{font-family:Creato;font-weight:500;font-display:swap;src:url(assets/creato_medium.otf)}
 @font-face{font-family:Creato;font-weight:700;font-display:swap;src:url(assets/creato_bold.otf)}
@@ -11,9 +12,14 @@ a:hover{text-decoration-color:#2b3bff}
 .hero h1{max-width:800px;margin:0 auto;line-height:0}
 .hero img{display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 main{flex:1;width:100%;max-width:960px;margin:0 auto;padding:48px 24px 0}
-h2.label{font-weight:800;font-size:30px;letter-spacing:3px;text-transform:uppercase;margin-bottom:18px}
-.frame{padding:3px;background:linear-gradient(120deg,#fb3b10,#7a1f95 50%,#0505f5);border-radius:6px;box-shadow:0 0 50px rgba(90,30,200,.35)}
+h2.label{font-family:Metropolitan,Creato,sans-serif;font-weight:400;font-size:34px;letter-spacing:1px;margin-bottom:22px}
+.frame{position:relative;--s:1;padding:3px;background:linear-gradient(120deg,#fb3b10,#7a1f95 50%,#0505f5);border-radius:6px;box-shadow:0 0 50px rgba(90,30,200,.35)}
 .app{display:grid;grid-template-columns:1fr 250px;gap:40px;align-items:end;background:#07070b;border-radius:4px;padding:40px 40px 0;overflow:hidden}
+.doodle{position:absolute;height:auto;pointer-events:none}
+.d1{width:calc(170px*var(--s));left:19.3%;top:calc(-15px*var(--s))}
+.d2{width:calc(110px*var(--s));right:calc(-23px*var(--s));top:calc(-19px*var(--s))}
+.d3{width:calc(54px*var(--s));left:calc(-24px*var(--s));bottom:calc(-17px*var(--s))}
+.d4{width:calc(128px*var(--s));left:42.3%;bottom:calc(-17px*var(--s))}
 .info{padding-bottom:40px;align-self:center}
 .info img{width:72px;height:72px;border-radius:16px;display:block}
 .info h3{margin-top:18px;font-weight:800;font-size:34px}
@@ -34,5 +40,5 @@ article h2{font-weight:700;font-size:20px;color:#fff;margin:30px 0 8px}
 article p{margin-bottom:10px}
 article hr{border:0;height:2px;background:linear-gradient(90deg,#fb3b10,#0505f5);margin:48px 0}
 .back{display:inline-block;margin-top:24px;font-weight:700}
-@media(max-width:680px){.app{grid-template-columns:1fr;padding:28px 24px 0}
+@media(max-width:680px){.frame{--s:.62}.app{grid-template-columns:1fr;padding:28px 24px 0}
 .info{padding-bottom:0}.phone{width:230px;height:310px;justify-self:center}}
